@@ -1,0 +1,5 @@
+{
+  "name": "Maskana",
+  "description": "A modern Islamic spiritual companion providing prayer times, Quran, Adhkar, Tasbeeh, and Qibla direction with a peaceful, elegant UI.",
+  "requestFramePermissions": ["geolocation"]
+}

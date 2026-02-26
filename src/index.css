@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-quran: "Amiri", serif;
+  
+  --color-islamic-green: #2D5A27;
+  --color-islamic-beige: #F5F2ED;
+  --color-islamic-navy: #1A2B3C;
+  --color-islamic-gold: #C5A059;
+}
+
+@layer base {
+  body {
+    @apply bg-islamic-beige text-islamic-navy transition-colors duration-300;
+  }
+  
+  .dark body {
+    @apply bg-islamic-navy text-islamic-beige;
+  }
+}
+
+.quran-text {
+  font-family: var(--font-quran);
+  line-height: 2.5;
+}
+
+/* RTL Support */
+[dir="rtl"] {
+  text-align: right;
+}
+
+.mobile-container {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
